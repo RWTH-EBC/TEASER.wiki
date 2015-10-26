@@ -3,7 +3,7 @@ We use a workflow similar to that of the [AixLib](https://github.com/RWTH-EBC/Ai
 We have the major, permanently existing branches:
 
 1. **master** - This branch should always be a stable version. Bugfixes will be merged directly into the master, with changing version number [see Semantic Versioning](http://semver.org/).
-2. **development** - Between each release the development of new features and minor revision is coordinatet in this branch. The targets of each release is documented via Milestones. After alls Milestones are sucessfully implemented in the development branch, it is merged into the master, and a new version will be released. The development branch is also kept up to date with the master.
+2. **development** - Between each release the development of new features and minor revision is coordinated in this branch. The targets of each release are documented via Milestones. After all Milestones are successfully implemented in the development branch, they are merged into the master, and a new version will be released. The development branch is also kept up to date with the master.
 
 If you want to contribute to TEASER, this is our Git workflow:
 
