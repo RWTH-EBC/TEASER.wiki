@@ -1,6 +1,6 @@
 We use a workflow similar to that of the [AixLib](https://github.com/RWTH-EBC/AixLib/wiki/Workflow) Library. Therefore, the following text is taken from the AixLib Wiki with some modifications:
 
-We have teo major, permanently existing branches:
+We have the major, permanently existing branches:
 
 1. **master** - This branch should always be a stable version. Bugfixes will be merged directly into the master, with changing version number [see Semantic Versioning](http://semver.org/).
 2. **development** - Between each release the development of new features and minor revision is coordinatet in this branch. The targets of each release is documented via Milestones. After alls Milestones are sucessfully implemented in the development branch, it is merged into the master, and a new version will be released. The development branch is also kept up to date with the master.
