@@ -1,9 +1,9 @@
 We use a workflow similar to that of the [AixLib](https://github.com/RWTH-EBC/AixLib/wiki/Workflow) Library. Therefore, the following text is taken from the AixLib Wiki with some modifications:
 
-We have the major, permanently existing branches:
+We have two major, **permanently** existing branches:
 
-1. **master** - This branch should always be a stable version. Bugfixes will be merged directly into the master, with changing version number [see Semantic Versioning](http://semver.org/).
-2. **development** - Between each release the development of new features and minor revision is coordinated in this branch. The targets of each release are documented via Milestones. After all Milestones are successfully implemented in the development branch, they are merged into the master, and a new version will be released. The development branch is also kept up to date with the master.
+1. **master** - This branch should always be a stable version. Bugfixes will be merged directly into the master, with changing version number (eg. from 0.1.12 -> 0.1.13, [see Semantic Versioning](http://semver.org/)) and a new release on GitHub.
+2. **development** - Between each each minor (e.g. v0.1.13 -> v0.2.0) and major (e.g. v1.6.5 -> v2.0.0) release the development of new features and minor revision is coordinated in this branch. The targets of each release are documented via Milestones (e.g. Milestone v0.3.0). After all issues of a release Milestone are successfully implemented in the development branch, the development branch is merged into the master, and a new version will be released. The development branch is also kept up to date with the master (bugfixes).
 
 If you want to contribute to TEASER, this is our Git workflow:
 
