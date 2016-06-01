@@ -28,6 +28,28 @@ In the [milestone](https://github.com/RWTH-EBC/TEASER/milestones) section the ta
 5. Create a pull request with **master** as _base_ and your branch as _compare_. And assign the pull request to someone for reviewing and merging it into the **master**.
 6. When reviewing other's code, add your comments on the issue tracker. If the revisions need further work, assign these to the original author.
 7. If the revisions are reviewed and correct, accept the pull requests, delete the branch, close the issue and publish a new release with a self explaining release title like "Bugfix in Class Y").
+8. Upload the new master release to PyPI (Python Package Index). Therefore use the commands:
+```
+python setup.py register 
+python setup.py sdist upload
+```
+you need write acces to the PyPI teaser account (please register at https://pypi.python.org/pypi and ask for it if you need it). and you need to create a `.pyirc` file in you top level TEASER directory that looks like this:
+```
+[distutils]
+index-servers =
+    pypi
+    pypi-test
+
+[pypi]
+repository=https://pypi.python.org/pypi
+username= USERNAME
+password= PASSWORD
+
+[pypi-test]
+repository=https://testpypi.python.org/pypi
+username= USERNAME
+password= PASSWORD
+```
 
 ## New/improve feature
 
